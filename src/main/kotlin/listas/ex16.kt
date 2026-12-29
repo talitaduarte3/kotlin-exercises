@@ -1,4 +1,4 @@
-package exercicios_lista
+package org.example.listas
 
 const val TAMANHO = 9
 const val SALARIO_BASE = 200

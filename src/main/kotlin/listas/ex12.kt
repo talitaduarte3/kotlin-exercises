@@ -1,4 +1,4 @@
-package exercicios_lista
+package org.example.listas
 
 class Aluno(
     val idade: Int,

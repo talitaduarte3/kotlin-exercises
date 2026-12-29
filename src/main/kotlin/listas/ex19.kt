@@ -1,4 +1,4 @@
-package exercicios_lista
+package org.example.listas
 
 fun main() {
     val sistemas = listOf("Windows Server", "Unix", "Linux", "Netware", "Mac OS", "Outro")

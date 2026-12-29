@@ -1,4 +1,4 @@
-package exercicios_lista
+package org.example.listas
 
 fun main(){
     val a = listOf(42, 7, 93, 18, 65, 31, 80, 4, 56, 27)

@@ -1,4 +1,4 @@
-package exercicios_lista
+package org.example.listas
 
 fun main(){
     val votos = IntArray(23)

@@ -1,4 +1,4 @@
-package exercicios_lista
+package org.example.listas
 
 const val ALUNOS = 10
 const val NOTAS = 4
